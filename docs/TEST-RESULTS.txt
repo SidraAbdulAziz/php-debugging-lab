@@ -1,0 +1,30 @@
+PHP 8.4.24 (cli) (built: Jul 31 2026 05:11:11) (NTS)
+PASS  01 reproduce: zero silently becomes one
+PASS  01 fix: preserve zero
+PASS  01 regression: missing value defaults to one
+PASS  01 regression: reject invalid quantity
+PASS  01 regression: reject null and boolean
+PASS  01 regression: bounds
+PASS  02 reproduce: floating-point truncation
+PASS  02 fix: exact cents
+PASS  02 regression: mixed decimal lengths
+PASS  02 regression: reject sub-cent values
+PASS  02 regression: empty basket and negative price
+PASS  03 reproduce: authenticated non-owner is allowed
+PASS  03 fix: deny non-owner
+PASS  03 regression: allow owner
+PASS  03 regression: deny unauthenticated and invalid identity
+PASS  04 reproduce: malformed JSON accepted as empty array
+PASS  04 fix: reject malformed JSON
+PASS  04 regression: valid object and empty object
+PASS  04 regression: reject array, scalar and null
+PASS  05 reproduce: first page skips initial rows
+PASS  05 fix: first page starts at zero
+PASS  05 regression: subsequent page
+PASS  05 regression: invalid bounds and overflow
+PASS  06 reproduce: apostrophe enters SQL text
+PASS  06 fix: statement stays constant; input becomes a parameter
+PASS  06 regression: SQL-like input remains a value
+SKIP  06 SQLite integration: pdo_sqlite unavailable
+
+26 passed | 0 failed | 1 skipped
