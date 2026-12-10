@@ -61,7 +61,7 @@ No Composer dependencies or web server are required.
 
 **Clone the repository**
 
-    git clone https://github.com/SidraDevLab/php-debugging-lab.git
+    git clone https://github.com/sidraabdulaziz/php-debugging-lab.git
 
 **Open the project**
 
@@ -90,5 +90,5 @@ PHP Development · Backend Debugging · Custom Software Solutions
 </p>
 
 <p align="center">
-Developed by <a href="https://github.com/SidraDevLab">Sidra DevLab</a>
+Developed by <a href="https://github.com/sidraabdulaziz">Sidra Aziz</a>
 </p>
